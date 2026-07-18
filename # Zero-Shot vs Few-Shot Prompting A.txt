@@ -1,0 +1,38 @@
+# Zero-Shot vs Few-Shot Prompting Assignment
+
+## Objective
+Compare Zero-Shot and Few-Shot prompting using ChatGPT, Claude, and Gemini.
+
+## Problem
+Classify 10 customer support messages into:
+- Complaint
+- Question
+- Praise
+
+## Repository Contents
+- prompts/
+  - Zero-shot prompt
+  - Few-shot prompt
+- results/
+  - Outputs from ChatGPT, Claude, and Gemini
+  - Accuracy comparison
+- report/
+  - Final assignment report (PDF)
+- video/
+  - LinkedIn video link
+
+## Results Summary
+
+| Tool | Zero-Shot | Few-Shot |
+|------|-----------|----------|
+| ChatGPT | 10/10 | 10/10 |
+| Claude | 9/10 | 10/10 |
+| Gemini | 9/10 | 10/10 |
+
+## Reflection
+
+Few-shot prompting produced more consistent results because the examples helped the AI understand the expected categories. While zero-shot prompting worked well, the additional context improved reliability and reduced ambiguity.
+
+## LinkedIn Video
+
+Paste your LinkedIn post URL here.

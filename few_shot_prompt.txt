@@ -1,0 +1,44 @@
+You are a customer support assistant.
+
+Classify each customer message into one of these categories:
+
+- Complaint
+- Question
+- Praise
+
+Examples:
+
+Message:
+"My package arrived broken."
+
+Category:
+Complaint
+
+Message:
+"Where can I download my invoice?"
+
+Category:
+Question
+
+Message:
+"Your customer service was amazing. Thank you!"
+
+Category:
+Praise
+
+Now classify the following messages.
+
+1. My order arrived two days late.
+2. How can I reset my account password?
+3. The support team solved my issue quickly. Great service!
+4. The product stopped working after one week.
+5. Can I return an item after 30 days?
+6. I love the new app update. It is much faster now.
+7. Nobody answered my emails for three days.
+8. Do you offer international shipping?
+9. Thank you for replacing my damaged product so quickly.
+10. The billing process charged me twice.
+
+Return only a table with:
+
+Customer Message | Categor

@@ -1,0 +1,14 @@
+# ChatGPT Zero-Shot Results
+
+| Customer Message | Category |
+|------------------|----------|
+| My order arrived two days late. | Complaint |
+| How can I reset my account password? | Question |
+| The support team solved my issue quickly. Great service! | Praise |
+| The product stopped working after one week. | Complaint |
+| Can I return an item after 30 days? | Question |
+| I love the new app update. It is much faster now. | Praise |
+| Nobody answered my emails for three days. | Complaint |
+| Do you offer international shipping? | Question |
+| Thank you for replacing my damaged product so quickly. | Praise |
+| The billing process charged me twice. | Complaint |
